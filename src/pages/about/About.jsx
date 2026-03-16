@@ -23,10 +23,6 @@ const About = () => {
           <p>
            We are a customer-focused electronics brand offering smartphones, laptops, TVs, and essential home appliances. Our products are selected for performance, durability, and long-term value.
           </p>
-          {/* <p>
-            Our products are carefully selected to ensure reliability,
-            performance, and long-term value for our customers.
-          </p> */}
         </div>
 
     
