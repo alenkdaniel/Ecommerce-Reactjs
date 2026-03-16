@@ -32,6 +32,7 @@ const Navbar = () => {
 
         {isAuthenticated && role !== "admin" && <Link to="/cart">Cart</Link>}
         {isAuthenticated && role !== "admin" && <Link to="/orders">Orders</Link>}
+        
       </div>
 
       <div className="nav-right">
